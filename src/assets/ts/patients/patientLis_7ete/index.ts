@@ -17,6 +17,7 @@ const patientLis_7ete: IPatient = {
         ETherapyMarksIds.pukaton2025,
         ETherapyMarksIds.streak100,
         ETherapyMarksIds.streakNew,
+        ETherapyMarksIds.roulette,
     ],
     registrationDate: 1766620800000,
 }

@@ -5,7 +5,7 @@ import examination1 from './examinations/examination1'
 
 const patient: IPatient = {
     id: '69249',
-    name: 'barsuk_nekromant',
+    name: 'HellJester2',
     image: null,
     sex: ESex.male,
     birthDate: '4.07.2026',
