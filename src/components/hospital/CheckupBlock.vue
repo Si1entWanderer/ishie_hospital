@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { TCheckboxValues } from '@/@types/ui'
 
-import { FORM_FIELDS } from '@/assets/ts/constants'
+import { EXAMINATIONS_FORM } from '@/assets/ts/examinations'
 
 import BlockWrapper from '@/components/common/BlockWrapper.vue'
 import VCheckboxGroup from '@/components/ui/VCheckboxGroup.vue'
@@ -52,7 +52,7 @@ function onInput(event: Event) {
             </div>
 
             <VCheckboxGroup
-                v-for="field in FORM_FIELDS"
+                v-for="field in EXAMINATIONS_FORM"
                 :class="$style.group"
                 :key="field.pk"
                 :data="field"

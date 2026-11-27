@@ -1,5 +1,9 @@
-import type { ITextBlock } from '@/@types/blocks'
 import { ESex, ETherapyMarksIds, ETherapyMarksGrades } from '@/assets/ts/enums'
+
+export interface IPatientExamination {
+    pk: string
+    elements: string[]
+}
 
 export interface IPatient {
     id: string
@@ -8,8 +12,7 @@ export interface IPatient {
     sex?: ESex
     birthDate?: string
     residentalAddress?: string
-    examination?: ITextBlock[]
-    examinations?: ITextBlock[][]
+    examinations?: IPatientExamination[][]
     therapyMarks?: ETherapyMarksIds[]
     staffName?: string
     staffExperience?: string

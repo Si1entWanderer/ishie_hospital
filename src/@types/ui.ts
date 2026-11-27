@@ -21,3 +21,7 @@ export enum EButtonStyles {
 export type EButtonTag = 'a' | 'button' | 'router-link'
 
 export type TSize = 'xsmall' | 'small' | 'medium' | 'large' | 'xlarge'
+
+export type TFieldsValues = {
+    [key: string]: (string | number)[]
+}

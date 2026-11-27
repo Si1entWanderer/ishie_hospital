@@ -1,5 +1,5 @@
 export interface ITextBlock {
-    id: number
+    id: number | string
     title: string
-    description?: string
+    description?: string | string[]
 }

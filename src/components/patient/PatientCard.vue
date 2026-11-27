@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, useCssModule } from 'vue'
 
-import type { IPatient } from '@/@types/patient'
+import type { IPatient, IPatientExamination } from '@/@types/patient'
 import { EPatientCardThemes } from '@/assets/ts/enums'
 
 import SEAL_IMAGE from '@/assets/images/seal.png'
@@ -11,6 +11,7 @@ import TextBlock from '@/components/common/TextBlock.vue'
 import VButton from '@/components/ui/VButton.vue'
 import StaffStatus from '@/components/patient/StaffStatus.vue'
 import PatientAvatar from '@/components/patient/PatientAvatar.vue'
+import { EXAMINATIONS } from '@/assets/ts/examinations'
 
 const SEAL_IMAGE_ALT = 'шуточная печать'
 
@@ -71,6 +72,15 @@ const activeExamination = computed(() =>
 function getNumberClassList(index: number) {
     return {
         [$style._active]: examinationIndex.value === index,
+    }
+}
+
+function getPatientTextBlock(item: IPatientExamination) {
+    const examination = EXAMINATIONS.find((examination) => examination.pk === item.pk)
+    return {
+        id: item.pk?.toString(),
+        title: examination?.label || '',
+        description: item.elements,
     }
 }
 </script>
@@ -180,10 +190,10 @@ function getNumberClassList(index: number) {
             </div>
 
             <TextBlock
-                v-for="text in activeExamination"
+                v-for="examination in activeExamination"
                 :class="$style.text"
-                :key="text?.id"
-                :data="text"
+                :key="examination?.pk"
+                :data="getPatientTextBlock(examination)"
             />
         </div>
 

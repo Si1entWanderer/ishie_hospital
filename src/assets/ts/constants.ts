@@ -482,3 +482,5 @@ export const STAFF_NAMES = {
 }
 
 export const MAINPAGE_BUTTON_TEXT = 'На главную'
+
+export const EXAMIATIONS_LIST_TYPE = ['symptoms', 'therapy'].map((item) => item.toString())

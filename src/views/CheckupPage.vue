@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { onMounted, ref, computed } from 'vue'
+import type { TFieldsValues } from '@/@types/ui'
 
 import {
     FILEDS_DEFAULT_VALUES,
     LOCALSTORAGE_FORM_KEY,
     LOCALSTORAGE_NAME_KEY,
-    FORM_FIELDS,
     MAINPAGE_BUTTON_TEXT,
 } from '@/assets/ts/constants'
 
@@ -13,39 +13,16 @@ import { createAndDownloadTextFile } from '@/utils/createAndDownloadTextFile'
 
 import CheckupBlock, { type TCheckupBlockEmit } from '@/components/hospital/CheckupBlock.vue'
 import VButton from '@/components/ui/VButton.vue'
+import { prepareExamination } from '@/utils/prepareExamination'
 
 const DOWNLOAD_BUTTON_TEXT = 'Скачать'
 const CLEAR_BUTTON_TEXT = 'Очистить'
-
-type TFieldsValues = {
-    [key: string]: (string | number)[]
-}
 
 const fieldsValues = ref<TFieldsValues>(FILEDS_DEFAULT_VALUES)
 const nameValue = ref('')
 
 const downloadFileText = computed(() => {
-    const blocks = []
-
-    if (nameValue.value) {
-        blocks.push(`Пациент ${nameValue.value}`)
-    }
-
-    FORM_FIELDS.forEach((field) => {
-        const key = field.pk
-        const values = fieldsValues.value[key]
-
-        if (values?.length) {
-            const valuesNamesString = field.variants
-                .filter((variant) => values.includes(variant.pk))
-                .map((variant) => variant.label)
-                .join('\r\n')
-
-            blocks.push(`${field.label}\r\n\r\n${valuesNamesString}`)
-        }
-    })
-
-    return blocks.join('\r\n\r\n\r\n\r\n')
+    return prepareExamination(fieldsValues, nameValue)
 })
 
 function onChange({ key, value }: TCheckupBlockEmit) {

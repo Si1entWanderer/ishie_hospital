@@ -15,7 +15,7 @@ import VButton from '@/components/ui/VButton.vue'
             </VButton>
 
             <BlockWrapper :class="$style.content">
-                <TextBlock v-for="block in RULES_DATA" :data="block" :key="block.description" />
+                <TextBlock v-for="block in RULES_DATA" :data="block" :key="block.id" />
             </BlockWrapper>
         </div>
     </div>

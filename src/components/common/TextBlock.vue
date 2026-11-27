@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import type { ITextBlock } from '@/@types/blocks'
 import { ETitleTag } from '@/assets/ts/enums'
+import { computed } from 'vue'
 
-withDefaults(
+const props = withDefaults(
     defineProps<{
         data: ITextBlock
         titleTag?: ETitleTag
@@ -11,6 +12,18 @@ withDefaults(
         titleTag: ETitleTag.h2,
     },
 )
+
+const descriptionFormatted = computed(() => {
+    if (!props.data.description) {
+        return ''
+    }
+
+    if (typeof props.data.description === 'string') {
+        return props.data.description
+    }
+
+    return props.data.description.map((item) => `<p>${item}</p>`).join('')
+})
 </script>
 
 <template>
@@ -19,7 +32,11 @@ withDefaults(
             <div v-html="data.title" />
         </component>
 
-        <div v-if="data.description" :class="$style.description" v-html="data.description" />
+        <div
+            v-if="descriptionFormatted"
+            :class="$style.description"
+            v-html="descriptionFormatted"
+        />
     </div>
 </template>
 
