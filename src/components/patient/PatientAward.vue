@@ -107,9 +107,14 @@ function onImageLoad(image: EImageType) {
     left: 50%;
     width: 70%;
     height: 70%;
-    background-color: $dark-100;
+    background-color: var(--color-fill-preloader);
     border-radius: 50%;
-    background: linear-gradient(90deg, $light-300 25%, $light-100 37%, $light-300 63%);
+    background: linear-gradient(
+        90deg,
+        var(--color-fill-preloader-backing) 25%,
+        var(--color-fill-preloader) 37%,
+        var(--color-fill-preloader-backing) 63%
+    );
     background-size: 400% 100%;
     animation: skeleton-loading 1.4s ease infinite;
     transform: translate(-50%, -50%);

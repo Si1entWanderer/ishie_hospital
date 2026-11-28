@@ -31,10 +31,10 @@ const emit = defineEmits<{
 }
 
 .button {
-    border: 4px solid $main-100;
+    border: 4px solid var(--color-stroke-secondary);
     border-radius: 24px;
     background: white;
-    color: $dark-0;
+    color: var(--color-text-body);
     font-size: 0;
     cursor: pointer;
     transition: 0.3s transform;

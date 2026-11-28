@@ -57,7 +57,7 @@ function onChecked(event: Event) {
 
 .title {
     margin: 0;
-    color: $main-0;
+    color: var(--color-text-accent);
 
     @include text(t2);
 }
@@ -83,7 +83,7 @@ function onChecked(event: Event) {
 }
 
 .label {
-    color: $dark-0;
+    color: var(--color-text-body);
 }
 
 .check {
@@ -91,7 +91,7 @@ function onChecked(event: Event) {
     flex-shrink: 0;
     width: 20px;
     height: 20px;
-    border: 2px solid $main-100;
+    border: 2px solid var(--color-stroke-secondary);
     border-radius: 4px;
     transition: 0.3s transform;
 

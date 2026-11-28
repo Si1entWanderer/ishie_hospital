@@ -126,7 +126,7 @@ onUnmounted(() => {
 }
 
 .navigation {
-    $hover-gradient-color: rgb(from $main-300 r g b / 50%);
+    $hover-gradient-color: rgb(from var(--color-fill-light) r g b / 50%);
 
     position: relative;
     padding: 0 4px;
@@ -172,7 +172,7 @@ onUnmounted(() => {
     z-index: 1;
     width: 24px;
     height: 24px;
-    color: $dark-0;
+    color: var(--color-text-body);
     transition: transform 0.3s;
 }
 </style>

@@ -35,7 +35,7 @@ const CLINIC_DESCRIPTION = 'Лечебное профилактическое у
 <style lang="scss" module>
 .TheHeader {
     padding: 12px 0;
-    border-bottom: 4px solid $main-100;
+    border-bottom: 4px solid var(--color-stroke-secondary);
     background: white;
 }
 
@@ -66,7 +66,7 @@ const CLINIC_DESCRIPTION = 'Лечебное профилактическое у
 
 .clinicName {
     margin: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
     cursor: help;
 
     @include text(h1);
@@ -74,7 +74,7 @@ const CLINIC_DESCRIPTION = 'Лечебное профилактическое у
 
 .clinicDescription {
     margin: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
     cursor: default;
 
     @include text(h2);

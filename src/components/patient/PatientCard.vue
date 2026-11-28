@@ -202,13 +202,10 @@ function getPatientTextBlock(item: IPatientExamination) {
 </template>
 
 <style lang="scss" module>
-$light-backgound-color: var(--light-backgound-color, $main-300);
-$border-color: var(--border-color, $main-100);
-
 .PatientCard {
     position: relative;
     display: flex;
-    background-color: $light-backgound-color;
+    background-color: var(--color-fill-light);
 
     @include respond-to(mobile) {
         flex-direction: column;
@@ -226,21 +223,21 @@ $border-color: var(--border-color, $main-100);
     flex-basis: 325px;
     gap: 24px;
     padding: 40px;
-    border-right: 2px solid $border-color;
+    border-right: 2px solid var(--color-stroke-secondary);
 
     @include respond-to(mobile) {
         flex-basis: 100%;
         gap: 20px;
         padding: 24px;
         border-right: none;
-        border-bottom: 2px solid $border-color;
+        border-bottom: 2px solid var(--color-stroke-secondary);
     }
 
     @media print {
         flex-basis: 325px;
         padding: 40px;
         gap: 24px;
-        border-right: 2px solid $border-color;
+        border-right: 2px solid var(--color-stroke-secondary);
         border-bottom: none;
     }
 }
@@ -301,11 +298,11 @@ $border-color: var(--border-color, $main-100);
 
 .tab {
     padding: 8px 24px 4px;
-    background-color: $light-backgound-color;
-    border: 3px solid $border-color;
+    background-color: var(--color-fill-light);
+    border: 3px solid var(--color-stroke-secondary);
     border-bottom-width: 4px;
     border-radius: 12px 12px 0 0;
-    color: $dark-0;
+    color: var(--color-text-body);
     cursor: pointer;
 
     @include text(p-4);
@@ -342,21 +339,21 @@ $border-color: var(--border-color, $main-100);
 
 .number {
     padding: 8px 16px;
-    border: 3px solid $border-color;
+    border: 3px solid var(--color-stroke-secondary);
     border-radius: 12px;
     background-color: white;
-    color: $dark-0;
+    color: var(--color-text-body);
     cursor: pointer;
 
     &._active {
-        background-color: $light-backgound-color;
+        background-color: var(--color-fill-light);
         cursor: default;
     }
 }
 
 .title {
     margin: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(t2);
 }
@@ -376,7 +373,7 @@ $border-color: var(--border-color, $main-100);
 
 .dataTitle {
     margin: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(l1);
 
@@ -387,7 +384,7 @@ $border-color: var(--border-color, $main-100);
 
 .dataDescription {
     margin: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p2-b);
 

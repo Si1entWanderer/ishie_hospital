@@ -53,12 +53,12 @@ const dateAddedValue = computed(() => format(props.data?.registrationDate || 0, 
     gap: 12px;
     padding: 16px;
     border-radius: 24px;
-    background-color: $main-300;
+    background-color: var(--color-fill-light);
     transition: 0.3s box-shadow;
     text-decoration: none;
 
     &:hover {
-        box-shadow: inset 0 0 0 4px $main-200;
+        box-shadow: inset 0 0 0 4px var(--color-shadow-hover-secondary);
     }
 
     &._size-large {
@@ -88,7 +88,7 @@ const dateAddedValue = computed(() => format(props.data?.registrationDate || 0, 
 }
 
 .name {
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p3);
 }
@@ -98,14 +98,14 @@ const dateAddedValue = computed(() => format(props.data?.registrationDate || 0, 
 }
 
 .label {
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(l3);
 }
 
 .text {
     margin-left: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p3-b);
 }

@@ -35,7 +35,7 @@ const TITLE = 'СПИСОК ПАЦИЕНТОВ'
 
 .title {
     margin: 0;
-    color: $main-0;
+    color: var(--color-text-accent);
 
     @include text(t1);
 
@@ -70,10 +70,10 @@ const TITLE = 'СПИСОК ПАЦИЕНТОВ'
 .link {
     display: flex;
     padding: 8px 24px;
-    border: 4px solid $main-100;
+    border: 4px solid var(--color-stroke-secondary);
     border-radius: 24px;
     text-decoration: none;
-    color: $dark-0;
+    color: var(--color-text-body);
     transition: 0.3s transform;
 
     &:hover {

@@ -153,11 +153,11 @@ const [twitchSocial, telegramSocial] = SOCIAL_LINKS
 
 .button {
     &._twitch {
-        --fill-color: #{$twitch};
+        --fill-color: var(--color-twitch);
     }
 
     &._telegram {
-        --fill-color: #{$telegram};
+        --fill-color: var(--color-telegram);
     }
 }
 
@@ -172,7 +172,7 @@ const [twitchSocial, telegramSocial] = SOCIAL_LINKS
     flex-basis: 100%;
     padding: 12px 24px;
     border-radius: 24px;
-    background-color: $main-0;
+    background-color: var(--color-fill-main);
     color: white;
     text-align: center;
 

@@ -58,7 +58,7 @@ const isLoading = ref(true)
     width: 100%;
     height: auto;
     aspect-ratio: 1/1;
-    color: $dark-0;
+    color: var(--color-text-body);
     object-fit: cover;
 }
 
@@ -69,7 +69,7 @@ const isLoading = ref(true)
     inset: 0;
     z-index: 1;
     overflow: hidden;
-    background-color: $light-300;
+    background-color: var(--color-fill-preloader-backing);
 
     &::before {
         content: '';

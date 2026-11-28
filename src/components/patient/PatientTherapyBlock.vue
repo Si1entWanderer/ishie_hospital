@@ -43,9 +43,9 @@ const activeMarks = computed(() =>
 .header {
     padding: 24px 40px 20px;
     border-radius: 46px 46px 0 0;
-    border-bottom: 2px solid $main-100;
-    background-color: $main-300;
-    color: $dark-0;
+    border-bottom: 2px solid var(--color-stroke-secondary);
+    background-color: var(--color-fill-light);
+    color: var(--color-text-body);
 
     @include text(t2);
 

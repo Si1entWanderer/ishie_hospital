@@ -88,14 +88,14 @@ const textContent = {
 
 .therapyName {
     margin: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p2-b);
 }
 
 .therapyDescription {
     margin: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p3);
 }

@@ -1,0 +1,52 @@
+:root {
+    // Main Theme
+    --color-main-0: #5e7ee9;
+    --color-main-100: #6984df;
+    --color-main-200: #afbeff;
+    --color-main-300: #e4eaff;
+
+    // Fluttershy Theme
+    --color-fluttershy-0: #5e7ee9;
+    --color-fluttershy-100: #6984df;
+    --color-fluttershy-200: #afbeff;
+    --color-fluttershy-300: #e4eaff;
+    --color-fluttershy-secondary-0: #e581b1;
+    --color-fluttershy-secondary-100: #f3b5cf;
+
+    // Common
+    --color-dark-0: #606060;
+    --color-dark-100: #ddd;
+
+    --color-light-0: #fff;
+    --color-light-100: #f6f6f6;
+    --color-light-200: #eee;
+
+    --color-twitch: #8956fb;
+    --color-telegram: #0088cc;
+
+    // Tokens
+    --color-fill-main: var(--color-main-0);
+    --color-fill-hover: var(--color-main-100);
+    --color-fill-light: var(--color-main-300);
+
+    --color-fill-preloader: var(--color-dark-100);
+    --color-fill-preloader-backing: var(--color-light-300);
+
+    --color-stroke-main: var(--color-main-0);
+    --color-stroke-secondary: var(--color-main-0);
+    --color-stroke-hover: var(--color-main-200);
+
+    --color-shadow-hover-main: var(--color-main-100);
+    --color-shadow-hover-secondary: var(--color-main-200);
+    --color-shadow-hover-light: var(--color-main-300);
+
+    --color-icon-main: var(--color-main-0);
+    --color-icon-inverted: var(--color-light-0);
+
+    --color-text-accent: var(--color-main-0);
+    --color-text-body: var(--color-dark-0);
+    --color-text-body-inverted: var(--color-light-0);
+    --color-text-light: var(--color-light-100);
+
+    --color-placeholder: var(var(--color-dark-100));
+}

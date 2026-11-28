@@ -1,9 +1,5 @@
-@forward 'variables';
-@forward 'mixins';
-
-@use 'variables' as *;
-@use 'mixins' as *;
 @use 'transitions';
+@use 'variables-css';
 
 * {
     box-sizing: border-box;

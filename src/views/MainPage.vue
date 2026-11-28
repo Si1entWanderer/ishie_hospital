@@ -4,7 +4,7 @@ import BentoHospitalInfo from '@/components/hospital/BentoHospitalInfo.vue'
 
 <template>
     <div :class="$style.MainPage">
-        <div :class="[$style.container, 'contianer']">
+        <div :class="[$style.container, 'container']">
             <BentoHospitalInfo />
         </div>
     </div>

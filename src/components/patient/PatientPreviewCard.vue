@@ -38,11 +38,11 @@ defineProps<IProps>()
     gap: 8px;
     padding: 20px;
     border-radius: 24px;
-    background-color: $main-300;
+    background-color: var(--color-fill-light);
     transition: 0.3s box-shadow;
 
     &:hover {
-        box-shadow: inset 0 0 0 4px $main-200;
+        box-shadow: inset 0 0 0 4px var(--color-shadow-hover-secondary);
     }
 }
 
@@ -56,14 +56,14 @@ defineProps<IProps>()
 }
 
 .label {
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(l3);
 }
 
 .text {
     margin-left: 0;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p3-b);
 }

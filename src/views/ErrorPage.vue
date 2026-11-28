@@ -100,7 +100,7 @@ const DESCRIPTION = 'А такой страницы не существует!'
     font-size: 176px;
     line-height: 1.15;
     font-weight: bold;
-    color: $light-100;
+    color: var(--color-text-light);
     transform: translate(-50%, -50%);
 
     @include respond-to(mobile-s) {
@@ -116,7 +116,7 @@ const DESCRIPTION = 'А такой страницы не существует!'
     font-size: 28px;
     line-height: 32px;
     font-weight: bold;
-    color: $main-0;
+    color: var(--color-text-accent);
 }
 
 .description {
@@ -124,7 +124,7 @@ const DESCRIPTION = 'А такой страницы не существует!'
     z-index: 1;
     margin-top: 0;
     margin-bottom: 32px;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p3);
 }

@@ -54,7 +54,7 @@ const descriptionFormatted = computed(() => {
 .title {
     margin: 0;
     text-transform: uppercase;
-    color: var(--title-color, $main-0);
+    color: var(--color-text-accent);
 
     @include text(t1);
 
@@ -68,7 +68,7 @@ const descriptionFormatted = computed(() => {
 }
 
 .description {
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p1);
 
@@ -102,11 +102,11 @@ const descriptionFormatted = computed(() => {
     }
 
     a {
-        color: $main-0;
+        color: var(--color-text-accent);
     }
 
     b {
-        color: $main-0;
+        color: var(--color-text-accent);
     }
 
     ul {

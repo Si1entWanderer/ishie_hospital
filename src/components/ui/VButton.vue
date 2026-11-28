@@ -37,26 +37,26 @@ const classList = computed(() => [$style[`_style-${props.style}`]])
     @include text(p3);
 
     &:hover {
-        box-shadow: 0 0 0 8px rgb(from var(--button-hover-color, $main-100) r g b / 20%);
+        box-shadow: 0 0 0 8px rgb(from var(--button-hover-color) r g b / 20%);
     }
 
     &:active {
-        box-shadow: 0 0 0 6px rgb(from var(--button-hover-color, $main-100) r g b / 20%);
+        box-shadow: 0 0 0 6px rgb(from var(--button-hover-color) r g b / 20%);
     }
 
     &._style-default {
         padding: 8px 20px;
-        border: 4px solid $main-100;
+        border: 4px solid var(--color-stroke-secondary);
         border-radius: 24px;
         background-color: white;
-        color: $dark-0;
+        color: var(--color-text-body);
     }
 
     &._style-filled {
-        --button-hover-color: var(--fill-color, #{$main-0});
+        --button-hover-color: var(--fill-color);
         padding: 8px 20px;
         border-radius: 24px;
-        background-color: var(--fill-color, $main-0);
+        background-color: var(--fill-color);
         color: white;
 
         @include text(p2-b);

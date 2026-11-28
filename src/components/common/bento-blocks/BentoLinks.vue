@@ -43,7 +43,7 @@ defineProps<IProps>()
     align-items: center;
     gap: 12px;
     padding: 24px;
-    border: 4px solid $main-100;
+    border: 4px solid var(--color-stroke-secondary);
     border-radius: 32px;
     background-color: white;
     text-decoration: none;
@@ -54,25 +54,25 @@ defineProps<IProps>()
     }
 
     &:hover {
-        box-shadow: 0 0 0 8px rgb(from $main-100 r g b / 20%);
+        box-shadow: 0 0 0 8px rgb(from var(--color-shadow-hover-main) r g b / 20%);
     }
 
     &:active {
-        box-shadow: 0 0 0 6px rgb(from $main-100 r g b / 20%);
+        box-shadow: 0 0 0 6px rgb(from var(--color-shadow-hover-main) r g b / 20%);
     }
 }
 
 .icon {
     width: 48px;
     height: 48px;
-    color: $main-0;
+    color: var(--color-text-accent);
 }
 
 .label {
     display: block;
     flex-grow: 1;
     text-align: center;
-    color: $dark-0;
+    color: var(--color-text-body);
 
     @include text(p1);
 
