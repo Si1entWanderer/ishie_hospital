@@ -26,6 +26,8 @@ const classList = computed(() => [$style[`_style-${props.style}`]])
 
 <style lang="scss" module>
 .VButton {
+    --button-hover-color: var(--color-shadow-hover-main);
+
     display: inline-flex;
     align-items: center;
     justify-content: center;
