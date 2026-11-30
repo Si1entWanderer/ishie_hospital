@@ -12,7 +12,11 @@ const patientPlanek21: IPatient = {
     birthDate: '15.08.2025',
     residentalAddress: 'Twitch канал vior_j',
     examinations: [examination1, examination2],
-    therapyMarks: [ETherapyMarksIds.donation3k, ETherapyMarksIds.streakNew],
+    therapyMarks: [
+        ETherapyMarksIds.streak100,
+        ETherapyMarksIds.donation3k,
+        ETherapyMarksIds.streakNew,
+    ],
     registrationDate: 1771632000000,
 }
 
