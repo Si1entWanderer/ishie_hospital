@@ -34,6 +34,5 @@ export function prepareExamination(fieldsValues: Ref<TFieldsValues>, name: Ref<s
         }
     })
 
-    return `${JSON.stringify(patientObj)}\r\n\r\n${JSON.stringify(examinationArr)}
-    `
+    return `${JSON.stringify(patientObj)}\r\n\r\n${JSON.stringify(examinationArr)}`
 }
