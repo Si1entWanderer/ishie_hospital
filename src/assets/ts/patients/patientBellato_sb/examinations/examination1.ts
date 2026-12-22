@@ -33,5 +33,4 @@ export default [
         ],
     },
     { pk: 'cardiacLoad', elements: ['Уровень MAX — Бьется Даже На Парковке'] },
-    { pk: 'therapyReferral', elements: ['Ветеран фильмотерапии(стрик 100)'] },
 ]
