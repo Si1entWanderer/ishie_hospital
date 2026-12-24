@@ -14,7 +14,11 @@ const patientMi5akiMei: IPatient = {
     birthDate: '12.12.2024',
     residentalAddress: 'Twitch канал vior_j',
     examinations: [examination1, examination2],
-    therapyMarks: [ETherapyMarksIds.pukaton2025, ETherapyMarksIds.streakNew],
+    therapyMarks: [
+        ETherapyMarksIds.pukaton2025,
+        ETherapyMarksIds.streak100,
+        ETherapyMarksIds.streakNew,
+    ],
     registrationDate: 1764460800000,
 }
 

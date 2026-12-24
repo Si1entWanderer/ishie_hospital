@@ -42,6 +42,7 @@ import patientMissMalina71 from '@/assets/ts/patients/patientMissMalina71'
 import patientBellato_sb from '@/assets/ts/patients/patientBellato_sb'
 import patientVAngelion_Bro from '@/assets/ts/patients/patientVAngelion_Bro'
 import patientTalianaDraigun from '@/assets/ts/patients/patientTalianaDraigun'
+import patientSenkofile2_j from '@/assets/ts/patients/patientSenkofile2_j'
 
 export default [
     patientAlyooha,
@@ -88,4 +89,5 @@ export default [
     patientBellato_sb,
     patientVAngelion_Bro,
     patientTalianaDraigun,
+    patientSenkofile2_j,
 ]
