@@ -17,22 +17,30 @@ export function prepareExamination(fieldsValues: Ref<TFieldsValues>, name: Ref<s
         registrationDate: Date.now(),
     }
     const examinationArr: IPatientExamination[] = []
+    let therapies = ''
 
     EXAMINATIONS_FORM.forEach((field) => {
         const key = field.pk
         const values = fieldsValues.value[key]
 
         if (values?.length) {
-            const valuesNamesString = field.variants
-                .filter((variant) => values.includes(variant.pk))
-                .map((variant) => variant.label)
+            if (key === 'therapyReferral') {
+                therapies = field.variants
+                    .filter((variant) => values.includes(variant.pk))
+                    .map((variant) => variant.label)
+                    .join('\r\n')
+            } else {
+                const valuesNamesString = field.variants
+                    .filter((variant) => values.includes(variant.pk))
+                    .map((variant) => variant.label)
 
-            examinationArr.push({
-                pk: field.pk,
-                elements: valuesNamesString,
-            })
+                examinationArr.push({
+                    pk: field.pk,
+                    elements: valuesNamesString,
+                })
+            }
         }
     })
 
-    return `${JSON.stringify(patientObj)}\r\n\r\n${JSON.stringify(examinationArr)}`
+    return `${JSON.stringify(patientObj)}\r\n\r\n${JSON.stringify(examinationArr)}\r\n\r\n${therapies}`
 }
